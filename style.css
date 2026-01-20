@@ -5,11 +5,11 @@
     --card-bg: #111111;
     --white: #111111;
     --border-color: #333333;
-    --neon-yellow: #FFD700; /* Pure Gold/Yellow */
+    --neon-yellow: #FFD700; 
     --btn-border: #FFD700;
 }
 
-/* Loader Styles */
+
 #loader {
     position: fixed;
     top: 0;
@@ -21,7 +21,7 @@
     display: flex;
     justify-content: center;
     align-items: center;
-    transition: height 0.8s ease-in-out; /* Curtain effect */
+    transition: height 0.8s ease-in-out; 
     overflow: hidden;
 }
 
@@ -52,12 +52,12 @@
 }
 
 body {
-    background-color: #050505; /* Pure black background base */
+    background-color: #050505; 
     color: var(--primary-text);
     overflow-x: hidden;
 }
 
-/* Animated Background Styles */
+
 .animated-bg {
     position: fixed;
     top: 0;
@@ -68,7 +68,7 @@ body {
     display: flex;
     flex-direction: column;
     justify-content: space-between;
-    opacity: 0.03; /* Very faint */
+    opacity: 0.03; 
     pointer-events: none;
     overflow: hidden;
     padding: 20px 0;
@@ -77,10 +77,10 @@ body {
 .scrolling-text {
     display: flex;
     white-space: nowrap;
-    font-size: 4rem; /* Smaller font size */
+    font-size: 4rem; 
     font-weight: 900;
     color: var(--neon-yellow);
-    animation: scrollText 30s linear infinite; /* Slower */
+    animation: scrollText 30s linear infinite; 
     transform: rotate(-5deg); 
 }
 
@@ -115,11 +115,11 @@ body {
     left: 0;
     width: 100%;
     height: 80px;
-    background: rgba(10, 10, 10, 0.95); /* Dark semi-transparent */
+    background: rgba(10, 10, 10, 0.95); 
     backdrop-filter: blur(10px);
     display: flex;
     align-items: center;
-    box-shadow: 0 2px 20px rgba(204, 255, 0, 0.05); /* Subtle neon glow */
+    box-shadow: 0 2px 20px rgba(204, 255, 0, 0.05); 
     z-index: 1000;
     border-bottom: 1px solid rgba(204, 255, 0, 0.1);
 }
@@ -143,7 +143,7 @@ body {
     font-weight: 800;
     font-size: 1.5rem;
     letter-spacing: -0.5px;
-    color: var(--neon-yellow); /* Neon text */
+    color: var(--neon-yellow); 
     text-shadow: 0 0 10px rgba(204, 255, 0, 0.3);
     text-transform: uppercase;
 }
@@ -163,7 +163,7 @@ body {
     cursor: default;
 }
 
-/* Main Content */
+
 .main-content {
     margin-top: 100px;
     padding-bottom: 60px;
@@ -231,7 +231,7 @@ body {
     padding-bottom: 10px;
 }
 
-/* Product Grid */
+
 .product-grid {
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
@@ -310,13 +310,38 @@ body {
     line-height: 1.4;
 }
 
+/* Buy Button Styles */
+.btn-buy {
+    display: inline-block;
+    width: 100%;
+    margin-top: 15px; 
+    padding: 12px 0;
+    background: var(--neon-yellow);
+    color: #050505; 
+    font-weight: 800;
+    text-decoration: none;
+    border-radius: 8px;
+    text-transform: uppercase;
+    font-size: 0.95rem;
+    transition: all 0.3s ease;
+    border: 2px solid var(--neon-yellow);
+    box-shadow: 0 0 10px rgba(204, 255, 0, 0.2);
+    letter-spacing: 0.5px;
+}
+.btn-buy:hover {
+    background: transparent;
+    color: var(--neon-yellow);
+    box-shadow: 0 0 20px rgba(204, 255, 0, 0.5);
+    transform: translateY(-2px);
+}
+
 .product-price {
     font-size: 1.1rem;
     font-weight: 600;
-    color: var(--neon-yellow); /* Neon Price */
+    color: var(--neon-yellow); 
 }
 
-/* Info Section */
+
 .info-section {
     margin-top: 60px;
     background: var(--card-bg);
@@ -368,7 +393,7 @@ body {
     box-shadow: 0 0 10px rgba(204, 255, 0, 0.1);
 }
 
-/* Footer */
+
 .footer {
     background: #000000;
     padding: 40px 0;
@@ -418,7 +443,7 @@ body {
     color: var(--secondary-text);
 }
 
-/* Responsive */
+
 @media (max-width: 768px) {
     .header-container {
         padding: 0 16px;
@@ -437,7 +462,7 @@ body {
     }
     
     .product-grid {
-        grid-template-columns: repeat(2, 1fr); /* 2 columns on mobile */
+        grid-template-columns: repeat(2, 1fr); 
         gap: 12px;
     }
     
@@ -457,6 +482,6 @@ body {
     }
 
     .scrolling-text {
-        font-size: 1.5rem; /* Smaller text on mobile */
+        font-size: 1.5rem; 
     }
 }
